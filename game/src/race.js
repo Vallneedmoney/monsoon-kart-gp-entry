@@ -95,7 +95,10 @@ export function useItem(race, kart) {
     case 'peel':
       race.slicks.push({ x: kart.x - Math.cos(kart.angle) * 30, y: kart.y - Math.sin(kart.angle) * 30, t: 30, owner: kart.i, peel: true });
       break;
-    case 'comet': kart.comet = 6; kart.invuln = Math.max(kart.invuln, 6); break;
+    case 'comet':
+      kart.comet = 6; kart.invuln = Math.max(kart.invuln, 6);
+      if (kart.isPlayer) banner(race, '★ COMET STAR! ★', '#ff5a7a');
+      break;
     case 'smoke':
       race.smokes.push({ x: kart.x - Math.cos(kart.angle) * 34, y: kart.y - Math.sin(kart.angle) * 34, t: 7, owner: kart.i });
       break;
