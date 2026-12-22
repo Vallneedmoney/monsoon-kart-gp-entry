@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Monsoon Kart GP — 6 tracks, 8 racers, 10 items, drift-boost cup racing</title>
+<style>
+  html,body{margin:0;padding:0;background:#0b1020;height:100%;overflow:hidden;font-family:"Segoe UI",system-ui,sans-serif}
+  #wrap{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:radial-gradient(1200px 700px at 50% 30%,#1b2a52,#0b1020)}
+  canvas{box-shadow:0 18px 60px rgba(0,0,0,.55);border-radius:10px;background:#79b34a}
+  #hint{position:fixed;left:0;right:0;bottom:6px;text-align:center;color:#9fb4dd;font-size:13px;pointer-events:none}
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="720"></canvas></div>
+<div id="hint">WASD / arrows drive &middot; SHIFT drift (release for boost) &middot; E or click use item &middot; mouse picks menus &middot; P pause &middot; R restart</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
